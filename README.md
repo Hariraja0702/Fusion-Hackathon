@@ -95,4 +95,4 @@ This project provides a foundation for developing intelligent, automated, and en
 
 **SMART AUTOMATED CLASSROOM**
 
-Any Questions?
+
